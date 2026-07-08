@@ -1,0 +1,6 @@
+# Ignore build and ide files
+.vs/
+*.class
+*.exe
+*.o
+*.log
